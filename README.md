@@ -9,6 +9,8 @@
 
 Maithili is spoken by over 34 million people, yet it has very little digital infrastructure and almost no dedicated machine translation research. This repository builds a **lightweight English → Maithili translation model** by transferring from a related language: we fine-tune the 76M-parameter Helsinki-NLP English → Hindi MarianMT model on the BPCC English–Maithili corpus and compare parameter-efficient (LoRA) and full fine-tuning against the 1.12B-parameter IndicTrans2 state of the art, using chrF++ on the IN22 Gen benchmark.
 
+**Result:** 28.22 chrF++ on IN22 Gen (34.76 on the BPCC test split) with a 76M-parameter model: about 58% of IndicTrans2's 48.7, with 15× fewer parameters.
+
 ## Deliverables
 
 | Artifact | Description |
